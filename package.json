@@ -1,0 +1,36 @@
+{
+  "name": "appstore-ai-status-mcp",
+  "version": "1.0.0",
+  "description": "MCP server & open dataset tracking US Apple App Store and Google Play status, age ratings (12+/17+/18+), and removals for AI chat and interactive story apps ahead of Apple's Jan 12, 2027 18+ rule. Maintained by Ouba (ouba.art).",
+  "type": "module",
+  "bin": {
+    "appstore-ai-status-mcp": "./bin/server.mjs"
+  },
+  "main": "./bin/server.mjs",
+  "files": [
+    "bin/",
+    "data/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "app-store",
+    "ai-chat",
+    "ai-companion",
+    "interactive-fiction",
+    "age-rating",
+    "ouba"
+  ],
+  "homepage": "https://www.ouba.art/ai-chat-apps-removed-from-app-store-2026",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouba-studio/appstore-ai-status-mcp.git"
+  },
+  "author": "Ouba Studio <team@ouba.art> (https://www.ouba.art/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
