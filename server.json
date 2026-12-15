@@ -1,4 +1,4 @@
-﻿{
+{
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ouba-studio/appstore-ai-status-mcp",
   "title": "App Store AI Chat Status & Jan 12 Compliance MCP",
